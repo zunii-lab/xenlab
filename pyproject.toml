@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xenlab"
-version = "0.1.0"
+version = "0.4.0"
 description = "XenLab — Pure Python TCP port scanner. Zero dependencies."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "MIT"
 
 [project.scripts]
 xenlab = "xenlab.cli:main"
